@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-nginx-declarativo
+spec:
+  containers:
+    - name: nginx-declarativo
+      image: nginx:stable
